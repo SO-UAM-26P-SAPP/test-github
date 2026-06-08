@@ -22,3 +22,17 @@ def restar(a: float, b: float):
         "operacion": "resta",
         "resultado": a - b
     }
+
+@app.get("multiplicar")
+def multiplicar(a: float, b: float):
+    return {
+        "operacion": "multiplicar",
+        "resultado": a * b
+    }
+
+@app.get("dividir")
+def dividir(a: float, b: float):
+    return {
+        "operacion": "dividir",
+        "resultado": a / b
+    }
